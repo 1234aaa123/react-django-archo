@@ -1,0 +1,16 @@
+.home-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 8px 0 24px;
+}
+.home-card {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+}
+.home-card h4 { margin: 0 0 6px; }
+@media (max-width: 900px) { .home-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 540px) { .home-meta { grid-template-columns: 1fr; } }

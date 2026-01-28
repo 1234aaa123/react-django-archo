@@ -1,0 +1,131 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 24px 0 16px;
+}
+
+.section-header h2 {
+  font-size: 42px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  text-align: center;
+  margin: 0;
+}
+
+.welcome {
+  max-width: 900px;
+  margin: 24px auto;
+  text-align: center;
+}
+
+.welcome h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.welcome p {
+  max-width: 900px;
+  margin: 0 auto 12px;
+}
+
+.section-cta {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.about h1 {
+  text-align: center;
+}
+
+.about-team h2 {
+  text-align: center;
+}
+
+.contact h1 {
+  text-align: center;
+}
+
+.services h2 {
+  text-align: center;
+}
+
+.project-details h1,
+.project-details h3 {
+  text-align: center;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 24px;
+  background: #2f1e16;
+  color: #fff;
+  border-radius: 8px;
+  margin: 24px 0;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.stat-label {
+  opacity: .9;
+}
+
+@media (max-width: 768px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.status {
+  margin-top: 8px;
+  color: var(--muted);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main.container {
+  flex: 1;
+}
+
+.section {
+  padding: 24px 0;
+}
+
+.cta {
+  text-align: center;
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}

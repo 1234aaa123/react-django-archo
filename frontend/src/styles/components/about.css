@@ -1,0 +1,29 @@
+.about-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 8px 0 24px;
+}
+.about-card {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+}
+.about-card h4 { margin: 0 0 6px; }
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 16px 0 32px;
+}
+.about { max-width: 900px; margin: 0 auto; }
+.about-team { margin-top: 24px; }
+@media (max-width: 900px) {
+  .about-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 540px) {
+  .about-meta { grid-template-columns: 1fr; }
+}

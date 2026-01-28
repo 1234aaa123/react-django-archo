@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+}
+img { width: 100%; height: auto; display: block; border-radius: 2px; }
+a { color: var(--text); text-decoration: none; }
+
